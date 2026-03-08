@@ -1,0 +1,56 @@
+spring:
+  application:
+    name: wiink
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/wiink
+    username: postgres
+    password: Mrityunjay@#12345
+    driver-class-name: org.postgresql.Driver
+
+  #    hikari:
+  #      pool-name: HikariCP
+  #      maximum-pool-size: 5
+  #      connection-timeout: 10000
+  #      idle-timeout: 60000
+  #      max-lifetime: 1800000
+  #      validation-timeout: 1800000
+  #      leak-detection-threshold: 0
+  #      initialization-fail-timeout: -1
+
+  jpa:
+    database: POSTGRESQL
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+server:
+  port: 8089
+  compression:
+    enabled: true
+    mime-types: application/json,application/xml,text/html,text/xml,text/plain
+    min-response-size: 1024
+
+#logging:
+#  level:
+#    org:
+#      springframework:
+#        security: debug
+
+security:
+  jwt:
+    secret: sy6c31BW6QawXXgwGTXOOVhvA49rRGqViCflelZy9QXIwV4UQ00XYSgqo2LB/wYh47cGc+I255Bfi1vSLPBbQg==
+    issuer: percival
+    access-ttl: 900
+    refresh-ttl: 604800
+    refresh-token-cookie: refreshToken
+    cookie-secure: true
+    cookie-http-only: true
+    cookie-same-site: lax
+
+springdoc:
+  swagger-ui:
+    path: /wiink-api

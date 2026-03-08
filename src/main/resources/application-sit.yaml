@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: wiink
+  datasource:
+    url: jdbc:postgresql://localhost:5432/auth
+    username: postgres
+    password: Mrityunjay@#12345
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    database: POSTGRESQL
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+server:
+  port: 8089
+  compression:
+    enabled: true
+    mime-types: application/json,application/xml,text/html,text/xml,text/plain
+    min-response-size: 1024
