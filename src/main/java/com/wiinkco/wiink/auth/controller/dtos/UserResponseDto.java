@@ -17,4 +17,5 @@ public class UserResponseDto {
     private String name;
     private String username;
     private boolean isActive;
+
 }
